@@ -1,1 +1,3 @@
-Welcome to the Personal-ACGN-Review wiki!
+纯粹是写点自己想写的东西，没什么参考价值。
+个人喜好影响严重，看看就好。
+施工缓慢
